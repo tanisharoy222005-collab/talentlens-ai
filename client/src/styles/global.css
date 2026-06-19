@@ -1,0 +1,315 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html,
+body,
+#root{
+  min-height:100vh;
+}
+
+body{
+  font-family:
+    Inter,
+    system-ui,
+    sans-serif;
+
+  background:
+    radial-gradient(
+      circle at top,
+      #172554 0%,
+      #0f172a 40%,
+      #020617 100%
+    );
+
+  color:#ffffff;
+}
+
+.app{
+  max-width:1400px;
+  margin:auto;
+  padding:50px 24px;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+  text-align:center;
+  margin-bottom:50px;
+}
+
+.hero h1{
+  font-size:72px;
+  font-weight:900;
+  letter-spacing:-2px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #ffffff,
+      #93c5fd,
+      #22d3ee
+    );
+
+  background-clip:text;
+  -webkit-background-clip:text;
+
+  color:transparent;
+  -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+  margin-top:18px;
+  color:#94a3b8;
+  font-size:18px;
+  max-width:700px;
+  margin-left:auto;
+  margin-right:auto;
+  line-height:1.7;
+}
+
+/* ================= CARD ================= */
+
+.card{
+  background:
+    rgba(15,23,42,.75);
+
+  backdrop-filter:blur(16px);
+
+  border:
+    1px solid rgba(255,255,255,.08);
+
+  border-radius:24px;
+
+  padding:28px;
+
+  margin-bottom:24px;
+
+  box-shadow:
+    0 10px 40px rgba(0,0,0,.4);
+}
+
+/* ================= TEXTAREA ================= */
+
+textarea{
+  width:100%;
+
+  min-height:220px;
+
+  background:#020617;
+
+  color:white;
+
+  border:
+    1px solid rgba(255,255,255,.1);
+
+  border-radius:18px;
+
+  padding:18px;
+
+  font-size:15px;
+
+  resize:vertical;
+
+  outline:none;
+
+  margin-top:10px;
+
+  transition:.25s;
+}
+
+textarea:focus{
+  border-color:#38bdf8;
+
+  box-shadow:
+    0 0 0 4px
+    rgba(56,189,248,.15);
+}
+
+/* ================= BUTTON ================= */
+
+button{
+  background:
+    linear-gradient(
+      90deg,
+      #2563eb,
+      #06b6d4
+    );
+
+  border:none;
+
+  color:white;
+
+  padding:
+    15px 28px;
+
+  border-radius:14px;
+
+  font-size:15px;
+
+  font-weight:700;
+
+  cursor:pointer;
+
+  margin-top:18px;
+
+  transition:.25s;
+}
+
+button:hover{
+  transform:
+    translateY(-2px);
+
+  box-shadow:
+    0 15px 30px
+    rgba(6,182,212,.3);
+}
+
+/* ================= GRID ================= */
+
+.grid{
+  display:grid;
+
+  grid-template-columns:
+    repeat(
+      auto-fit,
+      minmax(280px,1fr)
+    );
+
+  gap:20px;
+}
+
+/* ================= TITLES ================= */
+
+.section-title{
+  font-size:24px;
+  font-weight:800;
+  margin-bottom:20px;
+}
+
+/* ================= BADGES ================= */
+
+.badge{
+  display:inline-block;
+
+  padding:
+    10px 14px;
+
+  margin:6px;
+
+  border-radius:999px;
+
+  background:
+    rgba(59,130,246,.12);
+
+  border:
+    1px solid rgba(59,130,246,.2);
+
+  color:#93c5fd;
+
+  font-size:14px;
+
+  font-weight:600;
+}
+
+/* ================= QUESTIONS ================= */
+
+.question-card{
+  background:
+    rgba(2,6,23,.85);
+
+  border:
+    1px solid rgba(255,255,255,.08);
+
+  border-left:
+    4px solid #22d3ee;
+
+  padding:18px;
+
+  border-radius:16px;
+
+  margin-bottom:14px;
+
+  line-height:1.7;
+
+  transition:.2s;
+}
+
+.question-card:hover{
+  transform:
+    translateX(4px);
+}
+
+/* ================= STATS ================= */
+
+.stat-card{
+  text-align:center;
+}
+
+.stat-card h2{
+  font-size:58px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #60a5fa,
+      #22d3ee
+    );
+
+  background-clip:text;
+  -webkit-background-clip:text;
+
+  color:transparent;
+  -webkit-text-fill-color:transparent;
+}
+
+.stat-card p{
+  color:#94a3b8;
+}
+
+/* ================= LOADING ================= */
+
+.loading{
+  text-align:center;
+  font-size:22px;
+  font-weight:700;
+}
+
+/* ================= SCROLLBAR ================= */
+
+::-webkit-scrollbar{
+  width:8px;
+}
+
+::-webkit-scrollbar-track{
+  background:#020617;
+}
+
+::-webkit-scrollbar-thumb{
+  background:#334155;
+  border-radius:20px;
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:768px){
+
+  .app{
+    padding:20px;
+  }
+
+  .hero h1{
+    font-size:42px;
+  }
+
+  .hero p{
+    font-size:16px;
+  }
+
+  textarea{
+    min-height:180px;
+  }
+
+}
